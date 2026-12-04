@@ -1,0 +1,1215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极紧五花大绑_绳缚教学与安全指南_日式绑缚绳艺入门</title>
+<meta name="description" content="极紧五花大绑是一门关于日式绳缚与安全绳艺的专题站，收录绑缚技法教程、绳材选择、安全退场要点、术语表与实作经验，适合绳艺初学者与进阶练习者阅读参考。">
+<meta name="keywords" content="日式绳缚,绳艺教程,安全绑缚,绳材选择,绳缚术语">
+<style>
+:root{
+  --ink:#1c1a19;
+  --ink-2:#3d3833;
+  --muted:#6f675f;
+  --line:#e2dcd4;
+  --line-strong:#cfc6ba;
+  --bg:#f6f2ec;
+  --panel:#fffdfa;
+  --panel-2:#f1ebe2;
+  --brand:#8c2f24;
+  --brand-2:#b8503f;
+  --brand-soft:#f5e4df;
+  --accent:#2f5d50;
+  --accent-soft:#e2ede9;
+  --gold:#a8802f;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 1px 2px rgba(28,26,25,.05),0 8px 24px rgba(28,26,25,.06);
+  --shadow-sm:0 1px 2px rgba(28,26,25,.06);
+  --maxw:1300px;
+  --serif:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.35;margin:0;font-weight:700}
+p{margin:0 0 .9em}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;display:block}
+ul,ol{margin:0 0 .9em;padding-left:1.2em}
+li{margin-bottom:.35em}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+
+/* 吸顶区 */
+.sticky-top{position:sticky;top:0;z-index:60}
+.announce{
+  background:linear-gradient(90deg,#2a2422,#3a2f29 60%,#4a382f);
+  color:#f6ecdf;
+  font-size:13px;
+  letter-spacing:.02em;
+}
+.announce-inner{
+  max-width:var(--maxw);margin:0 auto;padding:8px 22px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:#e0a24a;flex:0 0 auto;
+  box-shadow:0 0 0 3px rgba(224,162,74,.22);
+}
+.announce b{color:#f0c583;font-weight:600}
+.announce a{color:#f0c583;text-decoration:underline;text-underline-offset:3px}
+.announce .sep{color:#8a7a6b}
+
+.site-header{
+  background:rgba(255,253,250,.96);
+  backdrop-filter:saturate(1.4) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:14px 22px;
+  display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand-mark{width:40px;height:40px;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:.04em}
+.brand-sub{font-size:11px;color:var(--muted);letter-spacing:.16em;text-transform:uppercase}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.main-nav a{
+  color:var(--ink-2);font-size:14px;padding:7px 11px;border-radius:8px;
+  text-decoration:none;white-space:nowrap;
+}
+.main-nav a:hover{background:var(--panel-2);color:var(--brand);text-decoration:none}
+.header-cta{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--brand);color:#fff;font-size:14px;
+  padding:9px 16px;border-radius:999px;border:none;cursor:pointer;
+  font-family:var(--sans);
+}
+.header-cta:hover{background:var(--brand-2);text-decoration:none;color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 78% -12%,rgba(184,80,63,.16),transparent 62%),
+    radial-gradient(760px 420px at 6% 108%,rgba(47,93,80,.13),transparent 60%),
+    linear-gradient(180deg,#faf6f0,#f2ece4);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:56px 22px 60px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:48px;align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:.18em;color:var(--brand);
+  background:var(--brand-soft);border:1px solid #ebd2ca;
+  padding:5px 12px;border-radius:999px;margin-bottom:20px;
+}
+.hero h1{
+  font-size:clamp(34px,4.6vw,56px);letter-spacing:.02em;
+  margin-bottom:16px;color:#211d1a;
+}
+.hero h1 .accent{color:var(--brand)}
+.hero-lead{font-size:17px;color:var(--ink-2);max-width:46ch;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;font-size:15px;
+  padding:11px 22px;border-radius:999px;border:1px solid transparent;
+  cursor:pointer;font-family:var(--sans);text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);text-decoration:none;color:#fff}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.btn-ghost:hover{background:var(--panel);border-color:var(--brand);color:var(--brand);text-decoration:none}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+.hero-stat b{display:block;font-family:var(--serif);font-size:23px;color:var(--brand);line-height:1.2}
+.hero-stat span{font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-visual svg{width:100%;max-width:400px;height:auto;filter:drop-shadow(0 18px 34px rgba(60,40,30,.16))}
+.hero-tag{
+  position:absolute;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:8px 13px;font-size:12.5px;color:var(--ink-2);
+  box-shadow:var(--shadow);line-height:1.4;
+}
+.hero-tag b{color:var(--brand);font-weight:600}
+.hero-tag.t1{top:6%;left:-6%}
+.hero-tag.t2{bottom:14%;right:-4%}
+.hero-tag.t3{bottom:-2%;left:12%}
+
+/* 布局 */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.layout{
+  display:grid;grid-template-columns:180px minmax(0,1fr) 264px;
+  gap:28px;align-items:start;padding:34px 0 10px;
+}
+.channel-col{position:sticky;top:calc(46px + 70px);}
+.side-col{position:sticky;top:calc(46px + 70px);display:flex;flex-direction:column;gap:20px}
+
+.panel{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow-sm);
+}
+.panel-head{
+  padding:13px 16px 12px;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+}
+.panel-head h2,.panel-head h3{font-size:14.5px;letter-spacing:.06em}
+.panel-head .mini{font-size:11.5px;color:var(--muted);letter-spacing:.08em}
+.panel-body{padding:14px 16px}
+
+/* 频道索引 */
+.channel-nav ul{list-style:none;margin:0;padding:8px}
+.channel-nav li{margin:0}
+.channel-nav a{
+  display:flex;align-items:center;gap:9px;
+  padding:8px 10px;border-radius:8px;font-size:14px;color:var(--ink-2);
+  text-decoration:none;line-height:1.4;
+}
+.channel-nav a:hover{background:var(--panel-2);color:var(--brand);text-decoration:none}
+.channel-nav a .num{
+  font-family:var(--serif);font-size:11.5px;color:var(--gold);
+  min-width:16px;letter-spacing:.02em;
+}
+.channel-note{
+  margin:8px 10px 12px;font-size:12px;color:var(--muted);
+  border-top:1px dashed var(--line);padding-top:10px;line-height:1.6;
+}
+
+/* 板块通用 */
+.section{margin-bottom:34px;scroll-margin-top:calc(46px + 74px)}
+.section-head{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  gap:14px;margin-bottom:16px;padding-bottom:11px;
+  border-bottom:2px solid var(--ink);
+  flex-wrap:wrap;
+}
+.section-head h2{font-size:22px;letter-spacing:.03em}
+.section-head .zh{display:block;font-size:12px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;margin-top:3px;font-family:var(--sans);font-weight:400}
+.section-head .more{font-size:13px;color:var(--brand);white-space:nowrap}
+.lead-text{font-size:15px;color:var(--ink-2);line-height:1.85}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow-sm);
+}
+.overview p:last-child{margin-bottom:0}
+.overview .tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{
+  font-size:12.5px;padding:4px 11px;border-radius:999px;
+  background:var(--panel-2);color:var(--ink-2);border:1px solid var(--line);
+  text-decoration:none;white-space:nowrap;
+}
+.tag:hover{background:var(--brand-soft);border-color:#e3c3ba;color:var(--brand);text-decoration:none}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease;
+}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:4/3;background:var(--panel-2)}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.card-type{
+  position:absolute;top:10px;left:10px;font-size:11.5px;
+  background:rgba(28,26,25,.78);color:#fff;padding:3px 9px;border-radius:999px;
+  letter-spacing:.04em;backdrop-filter:blur(2px);
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:16px;margin-bottom:6px;letter-spacing:.01em}
+.card-body h3 a{color:var(--ink);text-decoration:none}
+.card-body h3 a:hover{color:var(--brand)}
+.card-desc{font-size:13.2px;color:var(--muted);line-height:1.65;margin:0 0 11px;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:11px}
+.card-tags span{font-size:11.5px;color:var(--accent);background:var(--accent-soft);padding:2px 8px;border-radius:5px}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:11.8px;color:var(--muted);border-top:1px solid var(--line);padding-top:9px;
+}
+.card-meta .hot{color:var(--brand);font-weight:600}
+
+/* 动态列表 */
+.update-list{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.update-list li{
+  display:grid;grid-template-columns:78px minmax(0,1fr);gap:14px;
+  padding:13px 18px;border-bottom:1px solid var(--line);margin:0;align-items:baseline;
+}
+.update-list li:last-child{border-bottom:none}
+.update-list li:nth-child(odd){background:#fdfbf8}
+.update-list time{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.update-list .u-title{font-weight:600;font-size:14.5px;color:var(--ink)}
+.update-list .u-desc{font-size:13px;color:var(--muted);display:block;margin-top:1px}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cat-item{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 15px;text-decoration:none;color:var(--ink);display:block;
+  transition:border-color .16s ease,background .16s ease;
+}
+.cat-item:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none}
+.cat-item b{display:block;font-size:15px;margin-bottom:3px;font-family:var(--serif)}
+.cat-item span{font-size:12.3px;color:var(--muted);line-height:1.55;display:block}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 30px;box-shadow:var(--shadow-sm);
+}
+.article h2{font-size:22px;margin-bottom:14px}
+.article h3{font-size:17px;margin:24px 0 9px;color:var(--brand);letter-spacing:.02em}
+.article h3:first-of-type{margin-top:14px}
+.article p{font-size:15px;color:var(--ink-2);line-height:1.9}
+.article ul{font-size:14.7px;color:var(--ink-2);line-height:1.85}
+.article li b{color:var(--ink)}
+.pull{
+  border-left:3px solid var(--gold);background:#fbf6ec;
+  padding:12px 18px;margin:18px 0;font-size:14.5px;color:var(--ink-2);
+  border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+/* 指南步骤 */
+.steps{counter-reset:step;display:flex;flex-direction:column;gap:12px}
+.step{
+  counter-increment:step;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:15px 18px 15px 62px;position:relative;
+}
+.step::before{
+  content:counter(step,decimal-leading-zero);
+  position:absolute;left:16px;top:14px;
+  font-family:var(--serif);font-size:17px;color:var(--brand);
+  background:var(--brand-soft);width:32px;height:32px;border-radius:8px;
+  display:flex;align-items:center;justify-content:center;
+}
+.step b{display:block;font-size:15px;margin-bottom:3px;font-family:var(--serif)}
+.step p{font-size:13.6px;color:var(--muted);margin:0;line-height:1.7}
+
+/* FAQ */
+.faq{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  cursor:pointer;padding:14px 44px 14px 18px;font-size:15px;font-weight:600;
+  position:relative;list-style:none;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  font-size:19px;color:var(--brand);font-weight:400;line-height:1;
+}
+.faq details[open] summary::after{content:"−"}
+.faq details[open] summary{background:#fdfbf8;color:var(--brand)}
+.faq .ans{padding:0 18px 16px;font-size:14px;color:var(--ink-2);line-height:1.85}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 15px;font-size:13.4px;color:var(--ink-2);line-height:1.7;
+}
+.comment .who{
+  display:flex;align-items:center;gap:8px;margin-bottom:7px;
+  font-size:12.6px;color:var(--muted);
+}
+.avatar{
+  width:24px;height:24px;border-radius:50%;flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-size:11.5px;color:#fff;letter-spacing:.02em;
+}
+.comment .who b{color:var(--ink);font-weight:600;font-size:13px}
+.comment .who .star{margin-left:auto;color:var(--gold);font-size:11px;letter-spacing:1px}
+
+/* 资讯 */
+.news-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.news-item{
+  display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:12px;align-items:start;
+}
+.news-item img{width:112px;height:84px;object-fit:cover;border-radius:7px}
+.news-item time{font-size:11.5px;color:var(--muted);letter-spacing:.03em}
+.news-item h3{font-size:14.5px;margin:2px 0 5px;line-height:1.45}
+.news-item h3 a{color:var(--ink);text-decoration:none}
+.news-item h3 a:hover{color:var(--brand)}
+.news-item p{font-size:12.6px;color:var(--muted);margin:0;line-height:1.6}
+
+/* 推荐标签索引 */
+.reco-cloud{display:flex;flex-wrap:wrap;gap:9px}
+.reco-cloud a{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:7px 14px;border-radius:999px;font-size:13.5px;
+  background:var(--panel);border:1px solid var(--line-strong);color:var(--ink-2);
+  text-decoration:none;
+}
+.reco-cloud a:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft);text-decoration:none}
+.reco-cloud a em{font-style:normal;font-size:11.5px;color:var(--muted)}
+.reco-columns{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin-top:16px}
+.reco-columns h4{font-size:13.5px;color:var(--muted);letter-spacing:.1em;margin-bottom:8px;font-family:var(--sans);font-weight:600}
+.reco-columns ul{list-style:none;padding:0;margin:0;font-size:13.6px}
+.reco-columns li{padding:5px 0;border-bottom:1px dashed var(--line)}
+.reco-columns li:last-child{border-bottom:none}
+.reco-columns a{color:var(--ink-2)}
+.reco-columns a:hover{color:var(--brand)}
+
+/* 榜单 / 时间线 */
+.rank-list{list-style:none;padding:0;margin:0;counter-reset:rank}
+.rank-list li{
+  counter-increment:rank;display:grid;grid-template-columns:26px minmax(0,1fr) auto;
+  gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);margin:0;
+}
+.rank-list li:last-child{border-bottom:none}
+.rank-list li::before{
+  content:counter(rank);font-family:var(--serif);font-size:15px;
+  color:var(--muted);text-align:center;
+}
+.rank-list li:nth-child(-n+3)::before{color:var(--brand);font-weight:700}
+.rank-list .r-name{font-size:14.2px;color:var(--ink);font-weight:600}
+.rank-list .r-sub{font-size:12.2px;color:var(--muted);display:block;font-weight:400;margin-top:1px}
+.rank-list .r-val{font-size:12.5px;color:var(--brand);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.timeline{list-style:none;padding:0;margin:0;position:relative;padding-left:20px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line-strong)}
+.timeline li{position:relative;padding:0 0 16px 6px;margin:0}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-19px;top:7px;width:9px;height:9px;border-radius:50%;
+  background:var(--panel);border:2px solid var(--brand);
+}
+.timeline .t-year{font-family:var(--serif);font-size:13px;color:var(--brand);letter-spacing:.04em}
+.timeline .t-text{font-size:13.4px;color:var(--ink-2);line-height:1.65}
+
+/* 侧栏 */
+.search-box{display:flex;gap:8px}
+.search-box input{
+  flex:1;min-width:0;padding:9px 12px;border-radius:8px;
+  border:1px solid var(--line-strong);background:#fff;font-size:13.6px;
+  font-family:var(--sans);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-box button{
+  padding:9px 14px;border-radius:8px;border:none;background:var(--brand);color:#fff;
+  font-size:13.6px;cursor:pointer;font-family:var(--sans);
+}
+.search-box button:hover{background:var(--brand-2)}
+.search-result{margin-top:10px;font-size:12.8px;color:var(--muted);line-height:1.7}
+.search-result b{color:var(--brand)}
+.search-result .hit{display:block;padding:4px 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.search-result .hit:last-child{border-bottom:none}
+
+.side-list{list-style:none;padding:0;margin:0;font-size:13.6px}
+.side-list li{padding:8px 0;border-bottom:1px dashed var(--line);margin:0;line-height:1.55}
+.side-list li:last-child{border-bottom:none}
+.side-list a{color:var(--ink-2)}
+.side-list a:hover{color:var(--brand)}
+.side-list .meta{font-size:11.8px;color:var(--muted);display:block;margin-top:1px}
+
+.notice-card{
+  background:linear-gradient(160deg,#2b2422,#41322b);color:#f3e7d8;
+  border-radius:var(--radius);padding:18px 18px 16px;border:1px solid #4a382f;
+}
+.notice-card h3{font-size:14.5px;color:#f0c583;margin-bottom:8px;letter-spacing:.06em}
+.notice-card p{font-size:12.8px;line-height:1.75;color:#d8c9b8;margin-bottom:10px}
+.notice-card p:last-child{margin-bottom:0}
+.notice-card b{color:#fff}
+
+/* 页尾 */
+.site-footer{background:#221d1a;color:#c9bfb4;margin-top:22px;border-top:4px solid var(--brand)}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:44px 22px 26px}
+.footer-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px;margin-bottom:32px}
+.footer-brand{display:flex;align-items:center;gap:11px;margin-bottom:12px}
+.footer-brand .brand-name{color:#fff}
+.footer-brand .brand-sub{color:#8d8178}
+.footer-about{font-size:13px;line-height:1.8;color:#a89d93;max-width:34ch}
+.footer-col h4{font-size:13px;color:#f2e9de;letter-spacing:.12em;margin-bottom:12px;font-family:var(--sans);font-weight:600}
+.footer-col ul{list-style:none;padding:0;margin:0;font-size:13px}
+.footer-col li{margin-bottom:8px}
+.footer-col a{color:#a89d93;text-decoration:none}
+.footer-col a:hover{color:#f0c583;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid #3a322c;padding-top:18px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12.2px;color:#8d8178;line-height:1.7;
+}
+.footer-bottom .disc{max-width:70ch}
+
+/* 响应式 */
+@media (max-width:1100px){
+  .layout{grid-template-columns:168px minmax(0,1fr);}
+  .side-col{position:static;grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+  .channel-col{top:calc(46px + 66px)}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:34px;padding:44px 22px 48px}
+  .hero-visual{order:-1;max-width:320px;margin:0 auto}
+  .hero-tag{display:none}
+  .footer-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr;gap:22px}
+  .channel-col{position:static}
+  .channel-nav ul{display:flex;flex-wrap:wrap;gap:4px;overflow:visible}
+  .channel-nav li{flex:0 0 auto}
+  .channel-nav a{padding:7px 11px;background:var(--panel-2);font-size:13.2px}
+  .channel-note{display:none}
+  .side-col{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  body{font-size:15.5px}
+  .header-inner{padding:11px 16px;gap:12px}
+  .main-nav{order:3;width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .main-nav a{font-size:13.2px;padding:6px 9px}
+  .header-cta{display:none}
+  .wrap{padding:0 16px}
+  .announce-inner{padding:7px 16px;font-size:12.2px}
+  .hero-inner{padding:34px 16px 38px}
+  .hero h1{font-size:33px}
+  .hero-lead{font-size:15.5px}
+  .hero-stats{gap:18px}
+  .hero-stat b{font-size:20px}
+  .article{padding:20px 18px}
+  .overview{padding:19px 18px}
+  .side-col{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+  .section-head h2{font-size:19px}
+  .news-list{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .footer-top{grid-template-columns:1fr;gap:24px}
+  .update-list li{grid-template-columns:1fr;gap:2px}
+  .section{scroll-margin-top:calc(42px + 62px)}
+}
+@media (max-width:400px){
+  .cat-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+  .comment-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="announce">
+    <div class="announce-inner">
+      <span class="dot" aria-hidden="true"></span>
+      <span>本周新增 <b>6 篇</b> 绳缚实作档案</span>
+      <span class="sep">·</span>
+      <span>《后手缚安全退场》更新第 3 版</span>
+      <span class="sep">·</span>
+      <a href="#updates">查看更新明细</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="极紧五花大绑品牌标志">
+          <circle cx="24" cy="24" r="22" fill="#f5e4df" stroke="#8c2f24" stroke-width="1.6"/>
+          <path d="M11 17c6-3 12 3 18 0s8 1 8 1" fill="none" stroke="#8c2f24" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M11 24c6-3 12 3 18 0s8 1 8 1" fill="none" stroke="#b8503f" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M11 31c6-3 12 3 18 0s8 1 8 1" fill="none" stroke="#8c2f24" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="24" cy="24" r="4.4" fill="#2f5d50"/>
+          <path d="M24 19.6v-4M24 32.4v-4" stroke="#2f5d50" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">极紧五花大绑</span>
+          <span class="brand-sub">Shibari Archive</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#overview">领域概览</a>
+        <a href="#featured">精选条目</a>
+        <a href="#updates">最新更新</a>
+        <a href="#categories">分类</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">体验指南</a>
+        <a href="#faq">问答</a>
+        <a href="#comments">绳友评论</a>
+        <a href="#news">资讯</a>
+      </nav>
+
+      <button class="header-cta" type="button" onclick="document.getElementById('searchInput').focus()">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M11 11l3.2 3.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        检索档案
+      </button>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="hero-kicker">绳缚档案 · 安全优先</span>
+        <h1 id="hero-title">极紧<span class="accent">五花大绑</span></h1>
+        <p class="hero-lead">一个专门整理日式绳缚与安全绑缚技法的实作档案库：从绳材选择、基础绳结到后手缚、龟甲缚的分步拆解，每一条都标注风险等级与退场方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览精选条目</a>
+          <a class="btn btn-ghost" href="#guide">先看新手路径</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><b>128</b><span>技法档案</span></div>
+          <div class="hero-stat"><b>36</b><span>绳材实测</span></div>
+          <div class="hero-stat"><b>9</b><span>安全等级</span></div>
+          <div class="hero-stat"><b>2026.12</b><span>最近校订</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <svg viewBox="0 0 380 400" role="img" aria-label="多层绳圈交叠的绳缚结构示意图">
+          <defs>
+            <linearGradient id="ropeG" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#b8503f"/>
+              <stop offset="1" stop-color="#7d281e"/>
+            </linearGradient>
+            <linearGradient id="panelG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fffdfa"/>
+              <stop offset="1" stop-color="#f1ebe2"/>
+            </linearGradient>
+          </defs>
+          <rect x="30" y="26" width="320" height="348" rx="22" fill="url(#panelG)" stroke="#e2dcd4" stroke-width="1.5"/>
+          <circle cx="190" cy="150" r="86" fill="none" stroke="#e8dfd4" stroke-width="1.5" stroke-dasharray="4 6"/>
+          <ellipse cx="190" cy="150" rx="78" ry="58" fill="none" stroke="url(#ropeG)" stroke-width="9" stroke-linecap="round"/>
+          <ellipse cx="190" cy="150" rx="78" ry="58" fill="none" stroke="#f5d9d1" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 10"/>
+          <ellipse cx="190" cy="150" rx="54" ry="84" fill="none" stroke="url(#ropeG)" stroke-width="9" stroke-linecap="round"/>
+          <ellipse cx="190" cy="150" rx="54" ry="84" fill="none" stroke="#f5d9d1" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 10"/>
+          <circle cx="190" cy="150" r="20" fill="#2f5d50"/>
+          <circle cx="190" cy="150" r="8" fill="#f6f2ec"/>
+          <path d="M190 66v-16M190 250v16M106 150H90M290 150h-16" stroke="#cfc6ba" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M120 300h140" stroke="#e2dcd4" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M120 314h96" stroke="#e2dcd4" stroke-width="1.6" stroke-linecap="round"/>
+          <text x="190" y="348" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#a8802f" letter-spacing="3">KINBAKU  ·  ARCHIVE</text>
+        </svg>
+        <span class="hero-tag t1"><b>安全等级 3/9</b><br>新手可操作</span>
+        <span class="hero-tag t2"><b>后手缚</b><br>退场 15 秒</span>
+        <span class="hero-tag t3"><b>麻绳 6mm</b><br>实测 32 次</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="layout">
+
+      <!-- 左频道栏 -->
+      <aside class="channel-col" aria-label="频道索引">
+        <div class="panel channel-nav">
+          <div class="panel-head">
+            <h2>频道索引</h2>
+            <span class="mini">12</span>
+          </div>
+          <ul>
+            <li><a href="#featured"><span class="num">01</span>基础绳结</a></li>
+            <li><a href="#featured"><span class="num">02</span>后手缚</a></li>
+            <li><a href="#featured"><span class="num">03</span>龟甲缚</a></li>
+            <li><a href="#featured"><span class="num">04</span>吊缚悬吊</a></li>
+            <li><a href="#categories"><span class="num">05</span>绳材评测</a></li>
+            <li><a href="#categories"><span class="num">06</span>安全退场</a></li>
+            <li><a href="#deep"><span class="num">07</span>解剖与风险</a></li>
+            <li><a href="#guide"><span class="num">08</span>新手路径</a></li>
+            <li><a href="#faq"><span class="num">09</span>术语问答</a></li>
+            <li><a href="#news"><span class="num">10</span>绳艺资讯</a></li>
+            <li><a href="#comments"><span class="num">11</span>绳友评论</a></li>
+            <li><a href="#rank"><span class="num">12</span>热门榜单</a></li>
+          </ul>
+          <p class="channel-note">所有技法档案均标注风险等级与退场方式，实作前请先阅读安全条款。</p>
+        </div>
+      </aside>
+
+      <!-- 主内容 -->
+      <div class="main-col">
+
+        <section class="section" id="overview">
+          <div class="section-head">
+            <h2>领域概览<span class="zh">What this field covers</span></h2>
+          </div>
+          <div class="overview">
+            <p>极紧五花大绑所指的，是一整套以绳索为工具的绑缚技艺体系，核心来自日式绳缚（Shibari / Kinbaku）传统，同时融合了航海绳结、救援固定与舞台表演的实用技法。它包含的方向相当具体：<b>基础绳结</b>（单柱缚、双柱缚、腰缚）、<b>上身结构</b>（后手缚、龟甲缚、菱绳缚）、<b>悬吊系统</b>（吊点选择、承重分配、防坠落）、<b>绳材知识</b>（麻绳、黄麻、棉绳、合成纤维的直径与手感差异），以及最容易被忽略却最关键的<b>安全退场</b>——如何在 15 秒内解开全部绳结。</p>
+            <p>当前值得关注的具体内容，是绳索张力与神经压迫之间的关系研究：2026 年多份实作报告指出，手腕桡神经与肘部尺神经在持续压迫超过 12 分钟后风险显著上升，因此主流教学体系开始把“单点承重不超过 8 分钟”写进标准流程。另一条线索是绳材迭代，6mm 黄麻绳因摩擦系数与手感平衡，仍是后手缚最常用的规格；而 8mm 棉绳更适合长时间静态固定。对初学者而言，先掌握三种退场手法，再学任何一种上身结构，是这一领域公认的入门顺序。</p>
+            <div class="tagrow">
+              <a class="tag" href="#featured">后手缚教程</a>
+              <a class="tag" href="#featured">龟甲缚分解</a>
+              <a class="tag" href="#categories">绳材直径对照</a>
+              <a class="tag" href="#deep">神经压迫风险</a>
+              <a class="tag" href="#guide">安全退场手法</a>
+              <a class="tag" href="#faq">单柱缚与双柱缚区别</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="featured">
+          <div class="section-head">
+            <h2>精选技法档案<span class="zh">Selected routines</span></h2>
+            <a class="more" href="#categories">按分类筛选 →</a>
+          </div>
+          <div class="card-grid">
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/houshou-bu12/400/300" width="400" height="300" loading="lazy" alt="后手缚手腕交叉固定的绳结结构示意">
+                <span class="card-type">上身结构</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#deep">后手缚：手腕交叉固定标准式</a></h3>
+                <p class="card-desc">最基础也最常被误做的上身结构。重点不在“绑紧”，而在前臂与上臂的夹角控制在 90 度以内，避免肩关节过度外旋。档案含 6 个分步视角。</p>
+                <div class="card-tags"><span>风险 3/9</span><span>麻绳 6mm</span><span>退场 15 秒</span></div>
+                <div class="card-meta"><span>更新于 12 月 1 日</span><span class="hot">热度 9.4</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/guijia-bu07/400/300" width="400" height="300" loading="lazy" alt="龟甲缚菱形网格绳路俯视结构">
+                <span class="card-type">胸前结构</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#deep">龟甲缚：菱形网格的张力分配</a></h3>
+                <p class="card-desc">菱形网格的均匀度决定受力是否集中。本档案对比 5 种收尾打法，指出第 3 种最不容易在肋骨处形成单点压迫，附张力示意。</p>
+                <div class="card-tags"><span>风险 4/9</span><span>麻绳 6mm</span><span>静态固定</span></div>
+                <div class="card-meta"><span>更新于 11 月 28 日</span><span class="hot">热度 8.9</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/danzhu-fu21/400/300" width="400" height="300" loading="lazy" alt="单柱缚缠绕三圈后的收尾绳结特写">
+                <span class="card-type">基础绳结</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#guide">单柱缚：三圈一收的基础打法</a></h3>
+                <p class="card-desc">所有上身结构的起点。缠绕三圈、收尾结朝向身体外侧，是判断是否打对的两个硬标准。含常见错误对照图与修正方法。</p>
+                <div class="card-tags"><span>风险 1/9</span><span>入门必学</span><span>60 秒掌握</span></div>
+                <div class="card-meta"><span>更新于 11 月 26 日</span><span class="hot">热度 9.1</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/jiafu-bu33/400/300" width="400" height="300" loading="lazy" alt="吊缚悬吊系统吊点与承重分配示意">
+                <span class="card-type">悬吊系统</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#deep">吊缚悬吊：吊点承重与防坠配置</a></h3>
+                <p class="card-desc">悬吊是整门技艺中风险最高的分支。档案列出吊点静载测试流程、双绳冗余配置，以及必须两人协作的四个节点。</p>
+                <div class="card-tags"><span>风险 8/9</span><span>双人协作</span><span>静载测试</span></div>
+                <div class="card-meta"><span>更新于 11 月 22 日</span><span class="hot">热度 7.8</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/masheng-ce18/400/300" width="400" height="300" loading="lazy" alt="三种直径黄麻绳并排对比的绳材评测">
+                <span class="card-type">绳材评测</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#categories">6mm 黄麻绳：后手缚首选规格实测</a></h3>
+                <p class="card-desc">横评 9 款 6mm 黄麻绳的摩擦系数、起毛速度与手感回弹。结论：初捻偏松的款式更适合新手，收结不易卡死。</p>
+                <div class="card-tags"><span>绳材</span><span>9 款横评</span><span>摩擦系数</span></div>
+                <div class="card-meta"><span>更新于 11 月 19 日</span><span class="hot">热度 8.2</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/anquan-tuichang44/400/300" width="400" height="300" loading="lazy" alt="快速退场用的安全剪与松解路径演示">
+                <span class="card-type">安全退场</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#guide">15 秒安全退场：剪断点与松解顺序</a></h3>
+                <p class="card-desc">退场不是“全解开”，而是优先解除压迫最重的两个点位。档案给出三种结构的剪断优先级，以及安全剪的放置位置。</p>
+                <div class="card-tags"><span>安全优先</span><span>剪断优先级</span><span>必备工具</span></div>
+                <div class="card-meta"><span>更新于 12 月 2 日</span><span class="hot">热度 9.6</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/ling-sheng55/400/300" width="400" height="300" loading="lazy" alt="菱绳缚斜向交叉的绳路结构">
+                <span class="card-type">胸前结构</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#deep">菱绳缚：斜向交叉的四种变体</a></h3>
+                <p class="card-desc">菱绳缚的斜向走绳对肩部活动限制更大，四种变体分别对应不同活动自由度。含与龟甲缚的结构差异对照表。</p>
+                <div class="card-tags"><span>风险 5/9</span><span>4 种变体</span><span>活动限制</span></div>
+                <div class="card-meta"><span>更新于 11 月 15 日</span><span class="hot">热度 7.5</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/yaobu-jie66/400/300" width="400" height="300" loading="lazy" alt="腰缚作为悬吊起点的固定方式">
+                <span class="card-type">基础绳结</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#guide">腰缚：悬吊结构的起点固定</a></h3>
+                <p class="card-desc">腰缚承担悬吊时的主要承重，髋骨上缘的贴合度比绳结样式更重要。档案含三种腰缚打法与承重方向示意。</p>
+                <div class="card-tags"><span>风险 6/9</span><span>承重结构</span><span>3 种打法</span></div>
+                <div class="card-meta"><span>更新于 11 月 10 日</span><span class="hot">热度 7.1</span></div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="section" id="updates">
+          <div class="section-head">
+            <h2>最新更新与校订<span class="zh">Latest updates</span></h2>
+            <span class="more">近 14 天</span>
+          </div>
+          <ul class="update-list">
+            <li><time>12-03</time><span><span class="u-title">《后手缚安全退场》第 3 版上线</span><span class="u-desc">新增手腕桡神经压迫的 12 分钟阈值说明与自检步骤。</span></span></li>
+            <li><time>12-02</time><span><span class="u-title">15 秒安全退场档案校订</span><span class="u-desc">补充三种结构的剪断优先级图示，替换旧版顺序。</span></span></li>
+            <li><time>12-01</time><span><span class="u-title">后手缚标准式新增 6 个分步视角</span><span class="u-desc">加入前臂夹角 90 度的侧面判读视角，修正原图偏差。</span></span></li>
+            <li><time>11-29</time><span><span class="u-title">6mm 黄麻绳横评扩充至 9 款</span><span class="u-desc">新增两款初捻偏松样品，摩擦系数实测数据已更新。</span></span></li>
+            <li><time>11-28</time><span><span class="u-title">龟甲缚张力分配档案更新</span><span class="u-desc">第 3 种收尾打法的肋骨压迫示意重新绘制。</span></span></li>
+            <li><time>11-26</time><span><span class="u-title">单柱缚常见错误对照图发布</span><span class="u-desc">列出 5 类收尾结朝向错误，附修正后的正确结型。</span></span></li>
+            <li><time>11-24</time><span><span class="u-title">吊缚静载测试流程 v2 发布</span><span class="u-desc">增加双绳冗余配置的检查清单，共 11 项。</span></span></li>
+            <li><time>11-22</time><span><span class="u-title">吊缚悬吊档案上线</span><span class="u-desc">标注风险 8/9，明确要求双人协作与地面保护垫。</span></span></li>
+            <li><time>11-19</time><span><span class="u-title">绳材直径对照表开放下载</span><span class="u-desc">覆盖 4mm—10mm 共 7 个规格的手感与适用场景。</span></span></li>
+            <li><time>11-15</time><span><span class="u-title">菱绳缚四种变体对照表发布</span><span class="u-desc">按活动自由度排序，标出各自的最长固定时长。</span></span></li>
+          </ul>
+        </section>
+
+        <section class="section" id="categories">
+          <div class="section-head">
+            <h2>分类入口<span class="zh">Categories</span></h2>
+            <span class="more">8 个垂类</span>
+          </div>
+          <div class="cat-grid">
+            <a class="cat-item" href="#featured"><b>基础绳结</b><span>单柱缚、双柱缚、腰缚与收尾结型</span></a>
+            <a class="cat-item" href="#featured"><b>后手缚</b><span>手腕交叉固定与肩关节角度控制</span></a>
+            <a class="cat-item" href="#featured"><b>龟甲缚</b><span>菱形网格与肋骨处张力分配</span></a>
+            <a class="cat-item" href="#deep"><b>菱绳缚</b><span>斜向交叉走绳与活动限制变体</span></a>
+            <a class="cat-item" href="#deep"><b>吊缚悬吊</b><span>吊点承重、双绳冗余与防坠配置</span></a>
+            <a class="cat-item" href="#guide"><b>安全退场</b><span>剪断优先级与 15 秒松解顺序</span></a>
+            <a class="cat-item" href="#rank"><b>绳材评测</b><span>麻绳、黄麻、棉绳的直径与手感横评</span></a>
+            <a class="cat-item" href="#faq"><b>术语问答</b><span>绳缚名词解释与常见判断依据</span></a>
+          </div>
+        </section>
+
+        <section class="section" id="deep">
+          <div class="section-head">
+            <h2>深度解析：结构差异与风险判断<span class="zh">In-depth</span></h2>
+          </div>
+          <article class="article">
+            <h2>从单柱缚到吊缚：三种结构的本质区别</h2>
+            <p>很多人把绳缚结构当成“样式”来记，其实它们首先是三种不同的受力模型。<b>单柱缚</b>是摩擦固定，绳圈靠自身摩擦锁住，承重点分散在一整圈上；<b>后手缚</b>是三角约束，手腕、前臂、上臂形成闭合三角，肩关节的活动边界被压缩；<b>吊缚</b>则是悬吊承重，所有重量最后集中到少数几个吊点与腰缚上。理解这一点，比记住任何一张绳路图都重要。</p>
+
+            <h3>后手缚与龟甲缚的差异</h3>
+            <p>后手缚把限制放在背后，正面几乎无压迫，适合短时固定；龟甲缚把网格铺在胸前，受力面更均匀但一旦局部收紧就会形成单点压迫。两者的取舍很具体：</p>
+            <ul>
+              <li><b>压迫位置</b>：后手缚集中在腕部与肩前侧，龟甲缚集中在肋骨与胸骨两侧。</li>
+              <li><b>最长固定时长</b>：后手缚建议不超过 20 分钟，龟甲缚不超过 30 分钟，且每 10 分钟检查一次末梢循环。</li>
+              <li><b>退场难度</b>：后手缚 15 秒内可解，龟甲缚因绳路交叉多，完整松解通常需要 40 秒以上。</li>
+              <li><b>新手友好度</b>：后手缚更容易打对，龟甲缚的收尾打法错误率明显更高。</li>
+            </ul>
+
+            <h3>绳材规格如何影响判断</h3>
+            <p>直径与材质直接决定摩擦系数和压迫分布。6mm 黄麻绳摩擦系数高，收结不容易滑脱，适合后手缚与需要长时间保持的结构；8mm 棉绳更柔软，压迫感低，但摩擦不足，悬吊场景下必须配合双绳冗余。合成纤维绳虽然便宜，却在受力后容易形成细窄的压迫带，是多数教学体系明确不推荐的规格。</p>
+            <div class="pull">判断一条绳缚是否安全，看的不是“绑得多紧”，而是三个可测指标：单点承重时长、末梢循环状态、退场所需秒数。</div>
+
+            <h3>风险分级的四条依据</h3>
+            <p>本站的风险等级并非主观打分，而是按四条依据综合得出：是否涉及悬吊承重、是否压迫神经密集区（腕部桡神经、肘部尺神经、腋下臂丛）、是否限制呼吸（胸廓束缚角度）、以及单人能否独立完成退场。四条中命中两条即进入风险 6/9 以上区间，必须双人协作。</p>
+          </article>
+        </section>
+
+        <section class="section" id="guide">
+          <div class="section-head">
+            <h2>体验指南：从哪一条开始练<span class="zh">Learning path</span></h2>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <b>先练退场，再练绑缚</b>
+              <p>在学任何结构前，先用单柱缚练习剪断与松解，直到能在 15 秒内解除压迫最重的点位。这一步不通过，后面所有练习都不该开始。</p>
+            </div>
+            <div class="step">
+              <b>用单柱缚建立手感</b>
+              <p>缠绕三圈、收尾结朝外，重复 30 次。单柱缚打对了，双柱缚与腰缚基本是同一逻辑的延伸。</p>
+            </div>
+            <div class="step">
+              <b>再进入后手缚</b>
+              <p>后手缚是第一个上身结构，重点检查前臂与上臂夹角是否在 90 度以内，以及手腕是否能轻微转动——完全不能转动说明过紧。</p>
+            </div>
+            <div class="step">
+              <b>龟甲缚放在第三位</b>
+              <p>菱形网格需要均匀张力，建议先用 8mm 棉绳降低压迫感，熟练后再换 6mm 黄麻绳。</p>
+            </div>
+            <div class="step">
+              <b>吊缚必须有人带</b>
+              <p>悬吊涉及静载测试、双绳冗余与地面保护，不建议自学。至少在完成 20 次地面结构练习、并有一位有经验者现场指导下再尝试。</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="faq">
+          <div class="section-head">
+            <h2>常见问答<span class="zh">FAQ</span></h2>
+          </div>
+          <div class="faq">
+            <details open>
+              <summary>后手缚一般能保持多久？</summary>
+              <div class="ans">建议单次不超过 20 分钟，且每 10 分钟检查一次手腕末梢循环。若出现手指发麻、颜色变白或刺痛，应立即退场。桡神经在持续压迫超过 12 分钟后风险显著上升，这一阈值已被写入多数教学体系的标准流程。</div>
+            </details>
+            <details>
+              <summary>单柱缚和双柱缚有什么区别？</summary>
+              <div class="ans">单柱缚固定单个圆柱体（如一只手腕），靠绳圈自身摩擦锁住；双柱缚同时固定两个并排的圆柱体（如双手腕），需要额外的横向绕绳把两者绑在一起。双柱缚的退场难度更高，因为两处受力互相牵制。</div>
+            </details>
+            <details>
+              <summary>第一次接触，从哪个条目开始看比较好？</summary>
+              <div class="ans">从《单柱缚：三圈一收的基础打法》开始，配合《15 秒安全退场》一起看。先建立手感和退场意识，再进入后手缚。跳过基础直接学上身结构，是新手最常见的错误路径。</div>
+            </details>
+            <details>
+              <summary>龟甲缚和后手缚哪个风险更高？</summary>
+              <div class="ans">按本站分级，后手缚为 3/9，龟甲缚为 4/9。龟甲缚的风险主要来自肋骨与胸骨两侧的网格压迫，收尾打法不当会在局部形成单点压迫；后手缚的风险集中在腕部神经与肩关节过度外旋。</div>
+            </details>
+            <details>
+              <summary>绳缚用的麻绳应该选多粗？</summary>
+              <div class="ans">后手缚与龟甲缚常用 6mm 黄麻绳，摩擦系数与手感平衡最好；需要降低压迫感或长时间静态固定时，可换 8mm 棉绳。4mm 以下过细，容易形成窄压迫带；10mm 以上过粗，收结不牢靠。</div>
+            </details>
+            <details>
+              <summary>安全退场为什么强调“剪断优先级”？</summary>
+              <div class="ans">退场的目标不是解开全部绳结，而是在最短时间内解除压迫最重的点位。不同结构的优先剪断位置不同：后手缚优先剪腕部主承重圈，龟甲缚优先剪肋骨处收尾结，吊缚则必须先解除悬吊承重再处理身体绳圈。</div>
+            </details>
+          </div>
+        </section>
+
+        <section class="section" id="comments">
+          <div class="section-head">
+            <h2>绳友评论<span class="zh">Community</span></h2>
+            <span class="more">16 条</span>
+          </div>
+          <div class="comment-grid">
+            <div class="comment"><div class="who"><span class="avatar" style="background:#8c2f24">砚</span><b>砚舟</b><span class="star">★★★★★</span></div>后手缚那篇的前臂夹角说明很实用，我之前一直打得太紧，手腕转不动，按 90 度改过来舒服多了。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#2f5d50">青</span><b>青缇</b><span class="star">★★★★☆</span></div>6mm 黄麻绳横评数据挺细，不过我用的那款不在里面，希望能补上初捻偏紧的样品。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#a8802f">林</span><b>林间绳事</b><span class="star">★★★★★</span></div>15 秒退场真的救过一次场，剪断优先级写得比很多英文资料清楚。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#7d281e">南</span><b>南岸</b><span class="star">★★★★☆</span></div>龟甲缚第 3 种收尾打法确实不容易压肋骨，但菱形均匀度需要多练几次才稳。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#4a382f">夜</span><b>夜航船</b><span class="star">★★★☆☆</span></div>吊缚部分偏保守，风险 8/9 我觉得合理，但静载测试流程如果能给具体数值会更好。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#2f5d50">阿</span><b>阿箬</b><span class="star">★★★★★</span></div>单柱缚的三圈一收讲得很干净，收尾结朝外这个判断标准第一次看到有人明确写出来。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#8c2f24">木</span><b>木野</b><span class="star">★★★★☆</span></div>菱绳缚四种变体的活动自由度对照表很有用，我按表选了限制最小的那一种。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#a8802f">小</span><b>小满</b><span class="star">★★★★★</span></div>新手路径那五步顺序合理，我照着练了两周，确实比乱学稳。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#7d281e">陈</span><b>陈九</b><span class="star">★★★☆☆</span></div>内容不错，就是有些术语第一次出现没有解释，得来回翻问答。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#2f5d50">苏</span><b>苏木</b><span class="star">★★★★☆</span></div>腰缚作为悬吊起点的说明很关键，髋骨上缘贴合度比结型重要，这点很多教程都不提。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#4a382f">白</span><b>白露</b><span class="star">★★★★★</span></div>神经压迫那一段写得克制，没有吓人也没有轻描淡写，12 分钟阈值记住了。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#8c2f24">顾</span><b>顾行舟</b><span class="star">★★★★☆</span></div>8mm 棉绳压迫感低这点同意，但收结确实容易滑，悬吊必须双绳冗余。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#a8802f">禾</span><b>禾一</b><span class="star">★★★★★</span></div>风险分级四条依据讲得清楚，比单纯给个分数有说服力。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#2f5d50">程</span><b>程屿</b><span class="star">★★★☆☆</span></div>希望能出吊点静载测试的具体操作视频，光看文字还是不太敢动手。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#7d281e">温</span><b>温叙</b><span class="star">★★★★☆</span></div>龟甲缚和后手缚的最长固定时长写得很具体，我按 20 分钟设了计时器。</div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#4a382f">迟</span><b>迟野</b><span class="star">★★★★★</span></div>绳材直径对照表直接存手机了，买绳前翻一下很方便。</div>
+          </div>
+        </section>
+
+        <section class="section" id="news">
+          <div class="section-head">
+            <h2>绳艺资讯<span class="zh">News</span></h2>
+          </div>
+          <div class="news-list">
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/shibari-news01/600/400" width="600" height="400" loading="lazy" alt="绳缚教学标准修订会议现场资料图">
+              <div>
+                <time>2026-12-01</time>
+                <h3><a href="#deep">绳缚教学标准修订：单点承重 8 分钟写入流程</a></h3>
+                <p>多份实作报告推动下，主流教学体系开始把单点承重上限与末梢循环检查频率写进标准流程。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/hemp-rope02/600/400" width="600" height="400" loading="lazy" alt="黄麻绳生产与初捻工艺特写">
+              <div>
+                <time>2026-11-27</time>
+                <h3><a href="#categories">黄麻绳供应趋紧，6mm 规格价格上行</a></h3>
+                <p>受原料收成影响，初捻偏松的 6mm 黄麻绳交期拉长，部分绳友转向棉麻混纺替代。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/safety-scissors03/600/400" width="600" height="400" loading="lazy" alt="安全剪与快速退场工具摆拍">
+              <div>
+                <time>2026-11-21</time>
+                <h3><a href="#guide">安全剪配置讨论升温：放置位置成焦点</a></h3>
+                <p>社区讨论集中在“伸手可及”与“远离活动区”的矛盾，多数建议固定在腰侧而非地面。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/suspension-rig04/600/400" width="600" height="400" loading="lazy" alt="悬吊吊点与承重结构检查">
+              <div>
+                <time>2026-11-16</time>
+                <h3><a href="#deep">吊缚静载测试流程更新，新增 11 项检查清单</a></h3>
+                <p>新版流程强调双绳冗余与地面保护垫的强制配置，单人操作被明确排除在标准之外。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/kinbaku-term05/600/400" width="600" height="400" loading="lazy" alt="绳缚术语手册内页排版">
+              <div>
+                <time>2026-11-09</time>
+                <h3><a href="#faq">绳缚术语手册增补 14 个词条</a></h3>
+                <p>新增词条覆盖单柱缚、双柱缚、菱绳缚等基础结构，并统一了中文译名用法。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/community-meet06/600/400" width="600" height="400" loading="lazy" alt="绳艺交流活动现场的绳材展示桌">
+              <div>
+                <time>2026-11-04</time>
+                <h3><a href="#comments">冬季绳艺交流活动公布，安全退场列为必修环节</a></h3>
+                <p>活动要求参与者先通过退场演练再进入实作区，绳材与安全剪由主办方统一提供。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="reco">
+          <div class="section-head">
+            <h2>相关推荐<span class="zh">Related directions</span></h2>
+          </div>
+          <div class="reco-cloud">
+            <a href="#featured">单柱缚 <em>基础</em></a>
+            <a href="#featured">双柱缚 <em>基础</em></a>
+            <a href="#featured">后手缚 <em>上身</em></a>
+            <a href="#featured">龟甲缚 <em>胸前</em></a>
+            <a href="#deep">菱绳缚 <em>变体</em></a>
+            <a href="#deep">吊缚悬吊 <em>高阶</em></a>
+            <a href="#guide">安全退场 <em>必修</em></a>
+            <a href="#categories">绳材直径对照 <em>工具</em></a>
+          </div>
+          <div class="reco-columns">
+            <div>
+              <h4>同结构延伸</h4>
+              <ul>
+                <li><a href="#deep">腰缚承重方向示意</a></li>
+                <li><a href="#deep">龟甲缚收尾打法对比</a></li>
+                <li><a href="#deep">菱绳缚活动自由度对照</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>安全相关</h4>
+              <ul>
+                <li><a href="#guide">桡神经压迫阈值</a></li>
+                <li><a href="#guide">末梢循环自检步骤</a></li>
+                <li><a href="#guide">剪断优先级图示</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>绳材与工具</h4>
+              <ul>
+                <li><a href="#categories">6mm 黄麻绳横评</a></li>
+                <li><a href="#categories">8mm 棉绳适用场景</a></li>
+                <li><a href="#categories">安全剪放置位置</a></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="rank">
+          <div class="section-head">
+            <h2>热门榜单与档案时间线<span class="zh">Ranking &amp; Timeline</span></h2>
+          </div>
+          <div class="panel" style="margin-bottom:16px">
+            <div class="panel-head"><h3>本月热度榜 · 技法档案</h3><span class="mini">TOP 8</span></div>
+            <div class="panel-body">
+              <ol class="rank-list">
+                <li><span><span class="r-name">15 秒安全退场</span><span class="r-sub">剪断优先级与松解顺序</span></span><span class="r-val">9.6</span></li>
+                <li><span><span class="r-name">后手缚标准式</span><span class="r-sub">手腕交叉固定 6 视角</span></span><span class="r-val">9.4</span></li>
+                <li><span><span class="r-name">单柱缚三圈一收</span><span class="r-sub">入门必学基础结型</span></span><span class="r-val">9.1</span></li>
+                <li><span><span class="r-name">龟甲缚张力分配</span><span class="r-sub">5 种收尾打法对比</span></span><span class="r-val">8.9</span></li>
+                <li><span><span class="r-name">6mm 黄麻绳横评</span><span class="r-sub">9 款摩擦系数实测</span></span><span class="r-val">8.2</span></li>
+                <li><span><span class="r-name">吊缚悬吊系统</span><span class="r-sub">吊点承重与防坠配置</span></span><span class="r-val">7.8</span></li>
+                <li><span><span class="r-name">菱绳缚四种变体</span><span class="r-sub">活动自由度对照</span></span><span class="r-val">7.5</span></li>
+                <li><span><span class="r-name">腰缚承重结构</span><span class="r-sub">悬吊起点固定 3 打法</span></span><span class="r-val">7.1</span></li>
+              </ol>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h3>档案时间线</h3><span class="mini">2024—2026</span></div>
+            <div class="panel-body">
+              <ul class="timeline">
+                <li><span class="t-year">2024 · 春</span><span class="t-text">建立首批 24 篇基础绳结档案，统一风险分级口径。</span></li>
+                <li><span class="t-year">2024 · 秋</span><span class="t-text">后手缚与龟甲缚分步视角补齐，引入退场秒数标注。</span></li>
+                <li><span class="t-year">2025 · 夏</span><span class="t-text">绳材评测启动，完成 6mm 黄麻绳首轮 5 款横评。</span></li>
+                <li><span class="t-year">2025 · 冬</span><span class="t-text">吊缚悬吊分支上线，明确双人协作与地面保护要求。</span></li>
+                <li><span class="t-year">2026 · 秋</span><span class="t-text">安全退场档案修订至第 3 版，加入神经压迫阈值说明。</span></li>
+                <li><span class="t-year">2026 · 冬</span><span class="t-text">档案总数达 128 篇，绳材实测累计 36 款。</span></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 右辅助栏 -->
+      <aside class="side-col" aria-label="辅助栏">
+
+        <div class="panel">
+          <div class="panel-head"><h3>档案检索</h3><span class="mini">本地</span></div>
+          <div class="panel-body">
+            <div class="search-box">
+              <input id="searchInput" type="search" placeholder="输入结构或绳材，如：龟甲缚" aria-label="检索档案条目">
+              <button type="button" id="searchBtn">检索</button>
+            </div>
+            <div class="search-result" id="searchResult" aria-live="polite">输入关键词后在此显示匹配条目。</div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>近期热门条目</h3><span class="mini">周榜</span></div>
+          <div class="panel-body">
+            <ul class="side-list">
+              <li><a href="#guide">15 秒安全退场</a><span class="meta">安全退场 · 9.6</span></li>
+              <li><a href="#featured">后手缚标准式</a><span class="meta">上身结构 · 9.4</span></li>
+              <li><a href="#featured">单柱缚三圈一收</a><span class="meta">基础绳结 · 9.1</span></li>
+              <li><a href="#featured">龟甲缚张力分配</a><span class="meta">胸前结构 · 8.9</span></li>
+              <li><a href="#categories">6mm 黄麻绳横评</a><span class="meta">绳材评测 · 8.2</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="notice-card">
+          <h3>安全条款</h3>
+          <p>所有结构均需在<b>清醒、可随时沟通</b>的前提下进行。涉及悬吊的内容必须双人协作，并配备安全剪与地面保护垫。</p>
+          <p>出现麻木、刺痛、肤色变白，立即退场，不要等待计时结束。</p>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>术语速查</h3></div>
+          <div class="panel-body">
+            <ul class="side-list">
+              <li><a href="#faq">单柱缚</a><span class="meta">固定单个圆柱体</span></li>
+              <li><a href="#faq">双柱缚</a><span class="meta">固定两个并排圆柱体</span></li>
+              <li><a href="#faq">龟甲缚</a><span class="meta">菱形网格胸前结构</span></li>
+              <li><a href="#faq">菱绳缚</a><span class="meta">斜向交叉走绳</span></li>
+              <li><a href="#faq">腰缚</a><span class="meta">悬吊起点承重结构</span></li>
+            </ul>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <svg width="34" height="34" viewBox="0 0 48 48" role="img" aria-label="极紧五花大绑页脚标志">
+            <circle cx="24" cy="24" r="22" fill="#2b2422" stroke="#8c2f24" stroke-width="1.6"/>
+            <path d="M11 17c6-3 12 3 18 0s8 1 8 1" fill="none" stroke="#b8503f" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M11 24c6-3 12 3 18 0s8 1 8 1" fill="none" stroke="#e0a24a" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M11 31c6-3 12 3 18 0s8 1 8 1" fill="none" stroke="#b8503f" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">极紧五花大绑</span>
+            <span class="brand-sub">Shibari Archive</span>
+          </span>
+        </div>
+        <p class="footer-about">一个以安全为先的绳缚技法档案库，收录结构分解、绳材实测、风险分级与退场流程，供绳艺练习者查阅对照。</p>
+      </div>
+      <div class="footer-col">
+        <h4>技法分类</h4>
+        <ul>
+          <li><a href="#featured">基础绳结</a></li>
+          <li><a href="#featured">后手缚</a></li>
+          <li><a href="#featured">龟甲缚</a></li>
+          <li><a href="#deep">菱绳缚</a></li>
+          <li><a href="#deep">吊缚悬吊</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>实作与安全</h4>
+        <ul>
+          <li><a href="#guide">体验指南</a></li>
+          <li><a href="#guide">安全退场</a></li>
+          <li><a href="#deep">风险分级依据</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>档案与社区</h4>
+        <ul>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#categories">分类入口</a></li>
+          <li><a href="#rank">热门榜单</a></li>
+          <li><a href="#comments">绳友评论</a></li>
+          <li><a href="#news">绳艺资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="disc">风险等级、热度与实测数据为档案整理过程中的示例信息，随校订更新。所有技法内容仅供具备完全行为能力的成年练习者参考，请在清醒、自愿、可随时沟通的前提下进行，并优先保证退场通道畅通。</p>
+      <p>© 2026 极紧五花大绑 · 绳缚档案库</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var data = [
+    {t:'15 秒安全退场',d:'安全退场 · 剪断优先级与松解顺序',h:'#guide'},
+    {t:'后手缚标准式',d:'上身结构 · 手腕交叉固定 6 视角',h:'#featured'},
+    {t:'单柱缚三圈一收',d:'基础绳结 · 入门必学结型',h:'#featured'},
+    {t:'双柱缚打法',d:'基础绳结 · 双手腕并排固定',h:'#featured'},
+    {t:'龟甲缚张力分配',d:'胸前结构 · 5 种收尾打法对比',h:'#featured'},
+    {t:'菱绳缚四种变体',d:'胸前结构 · 斜向交叉走绳',h:'#deep'},
+    {t:'吊缚悬吊系统',d:'悬吊系统 · 吊点承重与防坠配置',h:'#deep'},
+    {t:'腰缚承重结构',d:'基础绳结 · 悬吊起点固定',h:'#guide'},
+    {t:'6mm 黄麻绳横评',d:'绳材评测 · 9 款摩擦系数实测',h:'#categories'},
+    {t:'8mm 棉绳适用场景',d:'绳材评测 · 长时间静态固定',h:'#categories'},
+    {t:'绳材直径对照表',d:'工具 · 4mm—10mm 共 7 规格',h:'#categories'},
+    {t:'桡神经压迫阈值',d:'安全 · 12 分钟风险说明',h:'#deep'},
+    {t:'末梢循环自检',d:'安全 · 每 10 分钟检查一次',h:'#guide'},
+    {t:'吊点静载测试',d:'悬吊 · 11 项检查清单',h:'#deep'},
+    {t:'风险分级四条依据',d:'深度解析 · 判断标准',h:'#deep'}
+  ];
+  var input = document.getElementById('searchInput');
+  var btn = document.getElementById('searchBtn');
+  var out = document.getElementById('searchResult');
+
+  function run(){
+    var q = (input.value || '').trim();
+    if(!q){
+      out.innerHTML = '输入关键词后在此显示匹配条目。';
+      return;
+    }
+    var hits = data.filter(function(item){
+      return (item.t + item.d).toLowerCase().indexOf(q.toLowerCase()) !== -1;
+    });
+    if(!hits.length){
+      out.innerHTML = '未找到与“<b>' + q.replace(/[<>&]/g,'') + '</b>”匹配的条目，试试“龟甲缚”“黄麻绳”或“退场”。';
+      return;
+    }
+    var html = '匹配 <b>' + hits.length + '</b> 条：';
+    hits.slice(0,6).forEach(function(item){
+      html += '<a class="hit" href="' + item.h + '">' + item.t + ' — ' + item.d + '</a>';
+    });
+    out.innerHTML = html;
+  }
+
+  btn.addEventListener('click', run);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); run(); }
+  });
+  input.addEventListener('input', function(){
+    if(!input.value.trim()){ out.innerHTML = '输入关键词后在此显示匹配条目。'; }
+  });
+})();
+</script>
+
+</body>
+                  </html>
